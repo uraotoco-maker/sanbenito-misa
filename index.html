@@ -1,0 +1,446 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow"><title>Santa Misa · Cantos y entonaciones · Capilla Santo Cristo</title>
+<style>
+@font-face{font-family:"Cormorant Garamond";font-weight:600;src:url(fonts/cormorant-garamond-600.woff) format("woff");font-display:swap}
+@font-face{font-family:"Cormorant Garamond";font-weight:700;src:url(fonts/cormorant-garamond-700.woff) format("woff");font-display:swap}
+@font-face{font-family:"DM Sans";font-weight:400;src:url(fonts/dm-sans-400.woff) format("woff");font-display:swap}
+@font-face{font-family:"DM Sans";font-weight:500;src:url(fonts/dm-sans-500.woff) format("woff");font-display:swap}
+:root{--bg:#181213;--ink:#f1e9e6;--gold:#e08792;--red:#f0a3ab;--mut:#b4a5a7;--line:#3a2e31;color-scheme:dark}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:calc(19px*var(--fs,1))/1.6 "DM Sans",system-ui,sans-serif}
+.tag{background:#241b1d;color:#b4a5a7;border-bottom:1px solid #3a2e31;text-align:center;font-size:13px;padding:4px}
+header .med{border-radius:50%}header{text-align:center;padding:28px 18px 10px}
+header small{letter-spacing:.2em;color:var(--gold);font-size:12px;text-transform:uppercase}
+header h1{font:700 40px/1.1 "Cormorant Garamond",serif;margin:8px 0 4px}
+header p{margin:0;color:var(--mut);font-size:16px}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);display:flex;gap:8px;overflow-x:auto;padding:10px 14px;white-space:nowrap}
+nav a{flex:none;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:15px;background:#241b1d}
+main{max-width:680px;margin:0 auto;padding:8px 18px 70px}
+h2{font:700 32px/1.15 "Cormorant Garamond",serif;margin:44px 0 10px;padding-top:14px;border-top:1px solid var(--line);color:var(--gold)}
+h3{font:600 calc(15px*var(--fs,1))/1.3 "DM Sans",sans-serif;letter-spacing:.12em;margin:26px 0 4px;color:var(--ink)}
+p{margin:0 0 12px}p.it{font-style:italic;color:var(--mut)}
+p.tr{font:italic 600 calc(21px*var(--fs,1))/1.5 "Cormorant Garamond",serif}.rb{color:var(--red)}
+.sc{display:block;margin:14px 0}.sc img{width:100%;height:auto;filter:invert(1) hue-rotate(180deg);mix-blend-mode:screen;opacity:.93;display:block}
+#bar,#drawer,#shade,#home,.pn{display:none}
+.big{display:block;padding:15px 18px;margin:0 0 10px;background:#241b1d;border:1px solid var(--line);border-radius:12px;color:var(--ink);text-decoration:none;font:600 24px/1.2 "Cormorant Garamond",serif}
+.pn{gap:10px;margin:36px 0 0}.pn a{flex:1;text-align:center;text-decoration:none;color:var(--ink);background:#241b1d;border:1px solid var(--line);border-radius:12px;padding:12px 8px;font-size:15px}
+@media(max-width:899px){
+ html.js nav,html.js header{display:none}
+ html.js #bar{display:flex;position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line);align-items:center;gap:12px;padding:8px 12px}
+ #bar button{font-size:26px;line-height:1;background:#241b1d;border:1px solid var(--line);border-radius:10px;padding:6px 13px;color:var(--ink)}
+ #bar img{border-radius:50%}#bar b{font:700 22px "Cormorant Garamond",serif}
+ html.js .sec{display:none}html.js .sec.on{display:block}
+ html.js #home.on{display:block;padding-top:22px}html.js #home h1{font:700 38px/1.1 "Cormorant Garamond",serif;text-align:center;margin:0 0 4px}html.js #home p.s{text-align:center;color:var(--mut);margin:0 0 22px}
+ html.js .pn{display:flex}
+ html.js .sec h2{border-top:0;margin-top:22px}
+ #shade.on{display:block;position:fixed;inset:0;background:#000a;z-index:30}
+ #drawer{display:block;position:fixed;top:0;bottom:0;left:0;width:82%;max-width:340px;background:var(--bg);z-index:40;overflow-y:auto;transform:translateX(-102%);transition:transform .2s;padding:14px 0 40px}
+ #drawer.on{transform:none}
+ #drawer a{display:block;color:var(--ink);text-decoration:none}
+ #drawer .m1{padding:13px 20px;font:700 22px "Cormorant Garamond",serif;color:var(--gold);border-top:1px solid var(--line)}
+ #drawer .m2{padding:8px 20px 8px 34px;font-size:16px}
+ #drawer .t{padding:4px 20px 12px;font-size:13px;letter-spacing:.15em;color:var(--mut);text-transform:uppercase}
+}
+footer{text-align:center;color:var(--mut);font-size:14px;padding:0 18px 40px}
+
+html[data-theme=light]{--bg:#f6f0e4;--ink:#1d1814;--gold:#9a2f3f;--red:#8f2d2d;--mut:#6b6254;--line:#d9ccb2;color-scheme:light}
+html[data-theme=light] .big,html[data-theme=light] nav a,html[data-theme=light] #bar button,html[data-theme=light] .pn a,html[data-theme=light] .tools button,html[data-theme=light] details.part,html[data-theme=light] .btn{background:#fffaf0}
+html[data-theme=light] .tag{background:#fffaf0;color:#6b6254;border-color:#d9ccb2}
+html[data-theme=light] .sc img,html[data-theme=light] details.part img{filter:none;mix-blend-mode:multiply;opacity:1}
+
+.tools{display:flex;gap:6px;justify-content:center;margin:12px 0 0}
+.tools button,.btn{font:500 15px "DM Sans",sans-serif;color:var(--ink);background:#241b1d;border:1px solid var(--line);border-radius:10px;padding:7px 13px;cursor:pointer}
+a.btn{display:inline-block;text-decoration:none;margin:0 0 14px}
+details.part{margin:8px 0 16px;border:1px solid var(--line);border-radius:12px;background:#241b1d;padding:0 12px}
+details.part summary{cursor:pointer;padding:12px 2px;font-weight:500;font-size:calc(16px*var(--fs,1));color:var(--gold)}
+details.part img{width:100%;height:auto;display:block;margin:0 0 12px;filter:invert(1) hue-rotate(180deg);mix-blend-mode:screen;opacity:.93;background:#fff}
+@media(max-width:899px){html.js #bar .tools{margin:0 0 0 auto}html.js #bar .tools button{padding:5px 9px;font-size:14px}}
+audio{width:100%;margin:6px 0 16px}.gl p{margin:0;border-bottom:1px solid var(--line)}.gl a{display:block;padding:11px 2px;color:var(--ink);text-decoration:none} #drawer details>summary{list-style:none;cursor:pointer}#drawer summary::-webkit-details-marker{display:none}
+ #drawer .mb>summary{padding:14px 20px;font:700 22px "Cormorant Garamond",serif;color:var(--gold);border-top:1px solid var(--line);text-transform:none}
+ #drawer .mb>summary::after,#drawer .ms>summary::after{content:"▾";float:right;font:16px "DM Sans",sans-serif;color:var(--mut)}
+ #drawer .mb[open]>summary::after,#drawer .ms[open]>summary::after{content:"▴"}
+ #drawer .ms>summary.m1{border-top:0;padding:11px 20px;font:600 20px "Cormorant Garamond",serif;color:var(--ink)}
+ #drawer .mb .m1{border-top:0;padding:11px 20px;font:600 20px "Cormorant Garamond",serif;color:var(--ink)}
+</style></head><body>
+<div class="tag">VISTA PREVIA · no publicada</div>
+<header><img class="med" src="img/medalla.webp" alt="" width="72" height="72"><br><small>Capilla Santo Cristo</small><h1>Santa Misa</h1><p>Cantos y entonaciones</p><div class="tools" id="tl"><button data-a="-">A−</button><button data-a="+">A+</button><button data-a="t">Claro / Oscuro</button></div></header>
+<nav><a href="#s1">Entrada</a><a href="#s2">Kyrie XVI</a><a href="#s3">Asperges me ad libitum I</a><a href="#s4">Vidi aquam</a><a href="#s5">Gloria Ambrosiano</a><a href="#s6">Aleluya</a><a href="#s7">Credo III</a><a href="#s8">Oración universal</a><a href="#s9">Ofertorio</a><a href="#s10">Prefacio</a><a href="#s11">Sanctus XVI</a><a href="#s12">Mysterium fidei</a><a href="#s13">Pater noster</a><a href="#s14">Quia tuum</a><a href="#s15">Agnus Dei XVI</a><a href="#s16">Comunión</a><a href="#s17">Post comunión</a><a href="#s18">Adoremus in aeternum</a><a href="#s19">Ite, missa est</a><a href="#s20">A la Santísima Virgen</a><a href="#s21">Cristo Jesús</a><a href="#s22">Himno a San Benito</a><a href="#s23">Grabaciones</a><a href="#s24">Para ensayar</a></nav>
+<div id="bar"><button id="mb" aria-label="Menú">☰</button><img src="img/medalla.webp" alt="" width="30" height="30"><b>Santa Misa</b><div class="tools" id="tl2"><button data-a="-">A−</button><button data-a="+">A+</button><button data-a="t">Tema</button></div></div>
+<div id="shade"></div><div id="drawer"><div class="t">Santa Misa · Índice</div><a class="m1" href="#home" style="border-top:0">Inicio</a><details class="mb"><summary>La misa</summary><details class="ms"><summary class="m1">Entrada</summary><a class="m2" href="#s1">Ver todo</a><a class="m2" href="#h1">Alma Bendice al Señor</a><a class="m2" href="#h2">Christus Vincit</a><a class="m2" href="#h3">Comienza el Sacrificio</a><a class="m2" href="#h4">El Señor es mi Fortaleza</a><a class="m2" href="#h5">En Medio de los Pueblos</a><a class="m2" href="#h6">Gloria y Honor a ti Señor</a><a class="m2" href="#h7">Lleguemos hasta el Señor</a><a class="m2" href="#h8">Me Adelantaré</a><a class="m2" href="#h9">Pueblo de Reyes</a><a class="m2" href="#h10">Rey de los Reyes</a><a class="m2" href="#h11">Señor Ante Tus Plantas</a><a class="m2" href="#h12">Un Solo Señor</a><a class="m2" href="#h13">Vayamos Jubilosos</a><a class="m2" href="#h14">Venimos con Alegría</a></details><a class="m1" href="#s2">Kyrie XVI</a><a class="m1" href="#s3">Asperges me ad libitum I</a><a class="m1" href="#s4">Vidi aquam</a><a class="m1" href="#s5">Gloria Ambrosiano</a><a class="m1" href="#s6">Aleluya</a><a class="m1" href="#s7">Credo III</a><a class="m1" href="#s8">Oración universal</a><details class="ms"><summary class="m1">Ofertorio</summary><a class="m2" href="#s9">Ver todo</a><a class="m2" href="#h15">Nuestra Oración</a><a class="m2" href="#h16">Padre Nuestro Recibid</a><a class="m2" href="#h17">Recibe Oh Dios el Pan</a><a class="m2" href="#h18">Recibe Oh Padre Santo</a><a class="m2" href="#h19">Señor Bendito Seas</a></details><a class="m1" href="#s10">Prefacio</a><a class="m1" href="#s11">Sanctus XVI</a><a class="m1" href="#s12">Mysterium fidei</a><a class="m1" href="#s13">Pater noster</a><a class="m1" href="#s14">Quia tuum</a><a class="m1" href="#s15">Agnus Dei XVI</a><details class="ms"><summary class="m1">Comunión</summary><a class="m2" href="#s16">Ver todo</a><a class="m2" href="#h20">Como el Ciervo</a><a class="m2" href="#h21">Cuerpo y Sangre de Jesus</a><a class="m2" href="#h22">En la Postrera Cena</a><a class="m2" href="#h23">Es mi Padre</a><a class="m2" href="#h24">Oh Buen Jesús</a><a class="m2" href="#h25">Señor mi Pastor</a><a class="m2" href="#h26">Vayamos a la Mesa</a><a class="m2" href="#h27">Yo Soy de Dios</a><a class="m2" href="#h28">Yo Soy el Pan de Vida</a><a class="m2" href="#h29">Yo Soy el Pan Vivo</a></details><details class="ms"><summary class="m1">Post comunión</summary><a class="m2" href="#s17">Ver todo</a><a class="m2" href="#h30">Anima Christi</a><a class="m2" href="#h31">Adoro te devote</a></details><a class="m1" href="#s18">Adoremus in aeternum</a><a class="m1" href="#s19">Ite, missa est</a><a class="m1" href="#s21">Cristo Jesús</a><a class="m1" href="#s22">Himno a San Benito</a></details><details class="mb"><summary>A la Virgen</summary><details class="ms"><summary class="m1">A la Santísima Virgen</summary><a class="m2" href="#s20">Ver todo</a><a class="m2" href="#h32">Alma Redemptoris Mater</a><a class="m2" href="#h33">Ave Regina caelorum</a><a class="m2" href="#h34">Regina caeli</a><a class="m2" href="#h35">Salve Regina</a></details></details><details class="mb"><summary>Grabaciones</summary><a class="m1" href="#s23">Ver todas</a><a class="m2" href="#g1">Aclamaciones</a><a class="m2" href="#g2">Gregoriano</a><a class="m2" href="#g3">Polifonía</a><a class="m2" href="#g4">Cantos varios en castellano</a></details><details class="mb"><summary>Para ensayar</summary><a class="m1" href="#s24">Para ensayar</a></details></div>
+<main>
+<section id="home"><h1>Santa Misa</h1><p class="s">Cantos y entonaciones · elegí uno</p><a class="big" href="#s1">Entrada</a><a class="big" href="#s2">Kyrie XVI</a><a class="big" href="#s3">Asperges me ad libitum I</a><a class="big" href="#s4">Vidi aquam</a><a class="big" href="#s5">Gloria Ambrosiano</a><a class="big" href="#s6">Aleluya</a><a class="big" href="#s7">Credo III</a><a class="big" href="#s8">Oración universal</a><a class="big" href="#s9">Ofertorio</a><a class="big" href="#s10">Prefacio</a><a class="big" href="#s11">Sanctus XVI</a><a class="big" href="#s12">Mysterium fidei</a><a class="big" href="#s13">Pater noster</a><a class="big" href="#s14">Quia tuum</a><a class="big" href="#s15">Agnus Dei XVI</a><a class="big" href="#s16">Comunión</a><a class="big" href="#s17">Post comunión</a><a class="big" href="#s18">Adoremus in aeternum</a><a class="big" href="#s19">Ite, missa est</a><a class="big" href="#s20">A la Santísima Virgen</a><a class="big" href="#s21">Cristo Jesús</a><a class="big" href="#s22">Himno a San Benito</a><a class="big" href="#s23">Grabaciones</a><a class="big" href="#s24">Para ensayar</a></section>
+<section class="sec" id="s1"><h2>Entrada</h2>
+
+<h3 id="h1">Alma Bendice al Señor</h3>
+<audio controls preload="none" src="audio/alma-bendice.mp3"></audio>
+<p class="">Alma, bendice al Señor, Rey potente de gloria. De sus mercedes esté viva en ti la memoria. Oh despertad, arpa y salterio entonad, himnos de honor y victoria.</p>
+<details class="part"><summary>Ver partitura</summary><img src="part/alma-bendice-al-senor-1.webp" alt="Partitura" loading="lazy"></details>
+<h3 id="h2">Christus Vincit</h3>
+<audio controls preload="none" src="audio/christus-vincit.mp3"></audio>
+<p class="it">Christus vincit! Christus regnat! Christus imperat!</p>
+<p class="">Leonem, Summo Pontifici et universali Patri, pax vita et salus perpetua.</p>
+<p class="">Giorgio, Archiepiscopo et omni clero sibi comisso, pax vita et salus perpetua.</p>
+<p class="">Tempora bona veniant, pax Christi Veniat, Regnum Christi veniat.</p>
+<details class="part"><summary>Ver partitura</summary><img src="part/christus-vincit-1.webp" alt="Partitura" loading="lazy"></details>
+<h3 id="h3">Comienza el Sacrificio</h3>
+<audio controls preload="none" src="audio/comienza-el-sacrificio.mp3"></audio>
+<p class="">Comienza el Sacrificio sublime del altar. Cantemos al que pronto, su Sangre nos va a dar.</p>
+<p class="">La hostia está dispuesta, y el cáliz redentor, ya se alza sobre el ara, cantemos al Señor.</p>
+<details class="part"><summary>Ver partitura</summary><img src="part/comienza-el-sacrificio-1.webp" alt="Partitura" loading="lazy"></details>
+<h3 id="h4">El Señor es mi Fortaleza</h3>
+<audio controls preload="none" src="audio/el-senor-es-mi-fortaleza.mp3"></audio>
+<p class="">El Señor es mi fortaleza y en Él me alegraré, sólo sus ojos miraré, en Él confío, no he de temer, en Él confío, no he de temer.</p>
+<details class="part"><summary>Ver partitura</summary><img src="part/el-senor-es-mi-fortaleza-1.webp" alt="Partitura" loading="lazy"></details>
+<h3 id="h5">En Medio de los Pueblos</h3>
+<audio controls preload="none" src="audio/en-medio-de-los-pueblos.mp3"></audio>
+<p class="">En medio de los pueblos, Columna de verdad, la santa Iglesia se alza cual mística Ciudad.</p>
+<p class="">Oh, Cristo, sálvanos, Señor, defiéndenos, devuelve a la humanidad, tu Paz y la unidad.</p>
+<details class="part"><summary>Ver partitura</summary><img src="part/en-medio-de-los-pueblos-1.webp" alt="Partitura" loading="lazy"></details>
+<h3 id="h6">Gloria y Honor a ti Señor</h3>
+<audio controls preload="none" src="audio/gloria-y-honor.mp3"></audio>
+<p class="">Gloria y honor a Ti, Señor, que nos diste la vida. Haz que guardemos fieles, tu palabra de Verdad.</p>
+<p class="">Gloria al Padre Creador, gloria al Hijo Redentor, gloria al Espíritu de Amor, por siglos sin fin, Amén.</p>
+<details class="part"><summary>Ver partitura</summary><img src="part/gloria-y-honor-a-ti-senor-1.webp" alt="Partitura" loading="lazy"></details>
+<h3 id="h7">Lleguemos hasta el Señor</h3>
+<audio controls preload="none" src="audio/lleguemos.mp3"></audio>
+<p class="it">Lleguemos hasta el Señor, cantando himnos de gozo.</p>
+<p class="">Aclamemos al Señor todos los hombres, sirvamos a Dios con alegría, cantando lleguemos hasta Él.</p>
+<details class="part"><summary>Ver partitura</summary><img src="part/lleguemos-hasta-el-senor-1.webp" alt="Partitura" loading="lazy"></details>
+<h3 id="h8">Me Adelantaré</h3>
+<audio controls preload="none" src="audio/me-adelantare.mp3"></audio>
+<p class="it">Me adelantaré hasta el altar de Dios, el gozo de mi vida.</p>
+<p class="">Sé piadoso conmigo Señor, y preserva mi alma del mal.</p>
+<details class="part"><summary>Ver partitura</summary><img src="part/me-adelantare-1.webp" alt="Partitura" loading="lazy"></details>
+<h3 id="h9">Pueblo de Reyes</h3>
+<audio controls preload="none" src="audio/pueblo-de-reyes.mp3"></audio>
+<p class="it">Pueblo de Reyes, asamblea santa, pueblo sacerdotal. Pueblo de Dios, bendice a tu Señor.</p>
+<p class="">Te cantamos oh Hijo amado del Padre, te alabamos Eterna Palabra, salida de Dios. Te cantamos oh Hijo de la Virgen María, te alabamos oh Cristo nuestro hermano, nuestro Salvador.</p>
+<details class="part"><summary>Ver partitura</summary><img src="part/pueblo-de-reyes-1.webp" alt="Partitura" loading="lazy"></details>
+<h3 id="h10">Rey de los Reyes</h3>
+<audio controls preload="none" src="audio/rey-de-los-reyes.mp3"></audio>
+<p class="">Rey de los reyes, Señor del orbe, Rey de las mentes y corazones, gloria al Señor.</p>
+<p class="">Ven Cristo y reina, tuyo es el cielo, tuya la tierra. Hoy te aclamamos, Rey de los hombres, gloria al Señor.</p>
+<details class="part"><summary>Ver partitura</summary><img src="part/rey-de-los-reyes-1.webp" alt="Partitura" loading="lazy"></details>
+<h3 id="h11">Señor Ante Tus Plantas</h3>
+<audio controls preload="none" src="audio/senor-ante-tus-plantas.mp3"></audio>
+<p class="">Señor ante tus plantas te rezo mi oración, la sangre del Cordero me alcance tu perdón.</p>
+<p class="">Por Cristo Redentor, concédenos Señor, participar los frutos de nuestra redención.</p>
+<details class="part"><summary>Ver partitura</summary><img src="part/senor-ante-tus-plantas-1.webp" alt="Partitura" loading="lazy"></details>
+<h3 id="h12">Un Solo Señor</h3>
+<audio controls preload="none" src="audio/un-solo-senor.mp3"></audio>
+<p class="it">Un solo Señor, una sola Fe, un solo Bautismo, un solo Dios y Padre.</p>
+<p class="">Llamados a guardar la unidad del Espíritu, por el vínculo de la paz. Cantamos y proclamamos.</p>
+<details class="part"><summary>Ver partitura</summary><img src="part/un-solo-senor-1.webp" alt="Partitura" loading="lazy"></details>
+<h3 id="h13">Vayamos Jubilosos</h3>
+<audio controls preload="none" src="audio/vayamos-jubilosos.mp3"></audio>
+<p class="it">Vayamos jubilosos al altar de Dios.</p>
+<p class="">Al sagrado altar nos guíen, su verdad y su justicia, a ofrecer el Sacrificio, que le da gloria infinita.</p>
+<details class="part"><summary>Ver partitura</summary><img src="part/vayamos-jubilosos-1.webp" alt="Partitura" loading="lazy"></details>
+<h3 id="h14">Venimos con Alegría</h3>
+<audio controls preload="none" src="audio/venimos-con-alegria.mp3"></audio>
+<p class="it">Venimos con alegría, a la casa del Señor, el Señor se halla en medio de nosotros, pues en su Nombre nos hemos reunido.</p>
+<p class="">Dios hizo maravillas en nosotros, la mano del Señor nos ha salvado.</p>
+<details class="part"><summary>Ver partitura</summary><img src="part/venimos-con-alegria-1.webp" alt="Partitura" loading="lazy"></details>
+</section>
+<section class="sec" id="s2"><h2>Kyrie XVI</h2>
+<audio controls preload="none" src="audio/kyrie-xvi.mp3"></audio>
+<a class="sc" href="misa-img/p04-1.webp" target="_blank"><img src="misa-img/p04-1.webp" width="558" height="200" alt="Partitura" loading="lazy"></a>
+<a class="sc" href="misa-img/p04-2.webp" target="_blank"><img src="misa-img/p04-2.webp" width="461" height="146" alt="Partitura" loading="lazy"></a>
+</section>
+<section class="sec" id="s3"><h2>Asperges me ad libitum I</h2>
+<audio controls preload="none" src="audio/asperges-me-ad-libitum-i.mp3"></audio>
+<a class="sc" href="misa-img/p05-1.webp" target="_blank"><img src="misa-img/p05-1.webp" width="593" height="570" alt="Partitura" loading="lazy"></a>
+<p class="tr"><span class="rb">M</span>e rociarás, Señor, con el hisopo y seré purificado: me lavarás y seré más blanco que la nieve.</p>
+<p class="tr"><span class="rb">Sal. 50.</span> Ten piedad de mí, Señor, según tu gran misericordia.</p>
+<p class="tr"><span class="rb">G</span>loria al Padre, y al Hijo, y al Espíritu Santo. Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.</p>
+</section>
+<section class="sec" id="s4"><h2>Vidi aquam</h2>
+<audio controls preload="none" src="audio/vidi-aquam.mp3"></audio>
+<a class="sc" href="misa-img/p06-1.webp" target="_blank"><img src="misa-img/p06-1.webp" width="606" height="685" alt="Partitura" loading="lazy"></a>
+<p class="tr"><span class="rb">V</span>i el agua que salía del templo, del lado derecho, aleluya; y a todos los que tocó esta agua se han salvado y cantan: Aleluya, aleluya.</p>
+<p class="tr"><span class="rb">Sal. 117.</span> Alabad al Señor porque es bueno, porque hace brillar eternamente su misericordia.</p>
+<p class="tr"><span class="rb">G</span>loria al Padre, y al Hijo, y al Espíritu Santo. Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.</p>
+</section>
+<section class="sec" id="s5"><h2>Gloria Ambrosiano</h2>
+<audio controls preload="none" src="audio/gloria-ambrosiano.mp3"></audio>
+<a class="sc" href="misa-img/p07-1.webp" target="_blank"><img src="misa-img/p07-1.webp" width="574" height="822" alt="Partitura" loading="lazy"></a>
+<a class="sc" href="misa-img/p08-1.webp" target="_blank"><img src="misa-img/p08-1.webp" width="574" height="405" alt="Partitura" loading="lazy"></a>
+<p class="tr"><span class="rb">G</span>loria a Dios en el cielo, y en la tierra paz a los hombres que ama el Señor.</p>
+<p class="tr">Por tu inmensa gloria te alabamos, te bendecimos, te adoramos, te glorificamos, te damos gracias, Señor Dios, Rey celestial, Dios Padre todopoderoso.</p>
+<p class="tr">Señor, Hijo único, Jesucristo. Señor Dios, Cordero de Dios, Hijo del Padre:</p>
+<p class="tr">Tú que quitas el pecado del mundo, ten piedad de nosotros; tú que quitas el pecado del mundo, atiende nuestras súplicas; tú que estás sentado a la derecha del Padre, ten piedad de nosotros:</p>
+<p class="tr">Porque sólo tú eres Santo, sólo tú Señor, sólo tú Altísimo, Jesucristo, con el Espíritu Santo en la gloria de Dios Padre.</p>
+<p class="tr">Amén.</p>
+</section>
+<section class="sec" id="s6"><h2>Aleluya</h2><h3>Aleluya 1</h3><audio controls preload="none" src="audio/aleluya-1.mp3"></audio><h3>Aleluya 2</h3><audio controls preload="none" src="audio/aleluya-2.mp3"></audio><h3>Aleluya 3</h3><audio controls preload="none" src="audio/aleluya-3.mp3"></audio></section>
+
+<section class="sec" id="s7"><h2>Credo III</h2>
+<audio controls preload="none" src="audio/credo-iii.mp3"></audio>
+<a class="sc" href="misa-img/p09-1.webp" target="_blank"><img src="misa-img/p09-1.webp" width="558" height="837" alt="Partitura" loading="lazy"></a>
+<a class="sc" href="misa-img/p10-1.webp" target="_blank"><img src="misa-img/p10-1.webp" width="558" height="875" alt="Partitura" loading="lazy"></a>
+<a class="sc" href="misa-img/p11-1.webp" target="_blank"><img src="misa-img/p11-1.webp" width="558" height="522" alt="Partitura" loading="lazy"></a>
+<p class="tr"><span class="rb">Creo en un solo Dios</span>, Padre todopoderoso, Creador del cielo y de la tierra, de todo lo visible y lo invisible.</p>
+<p class="tr">Creo en un solo Señor, Jesucristo, Hijo único de Dios, nacido del Padre antes de todos los siglos. Dios de Dios, Luz de Luz, Dios verdadero de Dios verdadero, engendrado, no creado, de la misma naturaleza del Padre; por quien todo fue hecho; que por nosotros los hombres y por nuestra salvación, bajó del cielo, y por obra del Espíritu Santo se encarnó de María, la Virgen, y se hizo hombre; y por nuestra causa fue crucificado, en tiempos de Poncio Pilato; padeció y fue sepultado, y resucitó al tercer día según las Escrituras,</p>
+<p class="tr">y subió al cielo, y está sentado a la derecha del Padre; y de nuevo vendrá con gloria para juzgar a vivos y muertos, y su reino no tendrá fin.</p>
+<p class="tr">Creo en el Espíritu Santo, Señor y dador de vida, que procede del Padre y del Hijo, que con el Padre y el Hijo recibe una misma adoración y gloria, y que habló por los profetas.</p>
+<p class="tr">Creo en la Iglesia, que es una, santa, católica y apostólica. Confieso que hay un solo bautismo para el perdón de los pecados. Espero la resurrección de los muertos y la vida del mundo futuro. Amén.</p>
+</section>
+<section class="sec" id="s8"><h2>Oración universal</h2>
+
+<h3>Señor, escucha y ten piedad</h3><audio controls preload="none" src="audio/senor-escucha-y-ten-piedad.mp3"></audio>
+<a class="sc" href="misa-img/p12-1.webp" target="_blank"><img src="misa-img/p12-1.webp" width="420" height="122" alt="Partitura" loading="lazy"></a>
+</section>
+<section class="sec" id="s9"><h2>Ofertorio</h2>
+
+<h3 id="h15">Nuestra Oración</h3>
+<audio controls preload="none" src="audio/nuestra-oracion.mp3"></audio>
+<p class="">Nuestra oración será como el incienso, que ascenderá hasta tu Majestad. Humilde pan y vino este tu pueblo, te ofrece hoy sobre tu altar de paz. Justo es cantar las maravillas todas, de un dios que dio su Hijo por amor.</p>
+<p class="">Por tu bondad glorificado seas, al recibir la ofrenda que es tu don. Esta oblación se hará el Cuerpo y Sangre, de mi Señor, Misterio en el altar. Justo es cantar las maravillas todas, de un dios que dio su Hijo por amor.</p>
+<details class="part"><summary>Ver partitura</summary><img src="part/nuestra-oracion-1.webp" alt="Partitura" loading="lazy"></details>
+<h3 id="h16">Padre Nuestro Recibid</h3>
+<audio controls preload="none" src="audio/padre-nuestro-recibid.mp3"></audio>
+<p class="">Padre nuestro, recibid, el humilde don del pan, de este pan que se convertirá en el Cuerpo de Jesús.</p>
+<p class="">Recibid también, Señor, los racimos de la vid, de la vid que se convertirá en la Sangre de Jesús.</p>
+<p class="">Con el vino y con el pan ofrecemos nuestro don, nuestra pobre vida de dolor, entregada con amor.</p>
+<p class="">Gloria al Padre y al amor, y a Jesús, nuestro Señor, bendigamos el nombre de Dios siempre y en todo lugar. Amen.</p>
+<details class="part"><summary>Ver partitura</summary><img src="part/padre-nuestro-recibid-1.webp" alt="Partitura" loading="lazy"></details>
+<h3 id="h17">Recibe Oh Dios el Pan</h3>
+<audio controls preload="none" src="audio/recibe-oh-dios-el-pan.mp3"></audio>
+<p class="">Recibe oh Dios, el pan que te ofrecemos, luego será el Cuerpo de Jesús. También acepta nuestros sacrificios, nuestra oración y nuestro corazón.</p>
+<p class="">Recibe oh Dios, el vino que ofrecemos, luego será la Sangre de Jesús. También acepta nuestros sacrificios, nuestra oración y nuestro corazón.</p>
+<p class="">Recíbelos, Señor, por nuestras faltas, por los que están aquí, junto al altar. Por los cristianos vivos y difuntos, por todo el mundo, por su salvación.</p>
+<details class="part"><summary>Ver partitura</summary><img src="part/recibe-oh-dios-el-pan-1.webp" alt="Partitura" loading="lazy"></details>
+<h3 id="h18">Recibe Oh Padre Santo</h3>
+<audio controls preload="none" src="audio/recibe-oh-padre-santo.mp3"></audio>
+<p class="">Recibe oh Padre Santo, esta Hostia inmaculada, que indignos te ofrecemos, por nuestros pecados y por la salud del mundo.</p>
+<p class="it">Ven eterno, Santificador, y bendice este Sacrificio.</p>
+<p class="">Recibe oh Padre Santo, este cáliz inmaculado, que indignos te ofrecemos, por nuestros pecados, y por la salud del mundo.</p>
+<details class="part"><summary>Ver partitura</summary><img src="part/recibe-oh-padre-santo-1.webp" alt="Partitura" loading="lazy"></details>
+<h3 id="h19">Señor Bendito Seas</h3>
+<audio controls preload="none" src="audio/senor-bendito-seas.mp3"></audio>
+<p class="">Señor bendito seas, por este don del pan, que de tus manos viene, y hacia tus manos va. Y cuando en el Señor, la ofrenda se convierta, nos cambie interiormente tu espíritu de amor.</p>
+<p class="">Recibe este Cáliz, con todo nuestro ser, que de tus manos viene, y hacia tus manos va. Y cuando en el Señor, la ofrenda se convierta, nos cambie interiormente tu espíritu de amor.</p>
+<details class="part"><summary>Ver partitura</summary><img src="part/senor-bendito-seas-1.webp" alt="Partitura" loading="lazy"></details>
+</section>
+<section class="sec" id="s10"><h2>Prefacio</h2>
+
+<a class="sc" href="misa-img/p14-1.webp" target="_blank"><img src="misa-img/p14-1.webp" width="721" height="375" alt="Partitura" loading="lazy"></a>
+<a class="sc" href="misa-img/p14-2.webp" target="_blank"><img src="misa-img/p14-2.webp" width="721" height="381" alt="Partitura" loading="lazy"></a>
+</section>
+<section class="sec" id="s11"><h2>Sanctus XVI</h2>
+<audio controls preload="none" src="audio/sanctus-xvi.mp3"></audio>
+<a class="sc" href="misa-img/p15-1.webp" target="_blank"><img src="misa-img/p15-1.webp" width="537" height="386" alt="Partitura" loading="lazy"></a>
+<p class="tr"><span class="rb">S</span>anto, Santo, Santo, es el Señor, Dios del universo. Llenos están el cielo y la tierra de su Gloria. Hosanna en el cielo. Bendito el que viene en nombre del Señor. Hosanna en el cielo.</p>
+</section>
+<section class="sec" id="s12"><h2>Mysterium fidei</h2>
+<h3>Canto gregoriano</h3><audio controls preload="none" src="audio/mysterium-fidei.mp3"></audio>
+<h3>Anunciamos tu muerte, Señor</h3><audio controls preload="none" src="audio/anunciamos-tu-muerte.mp3"></audio>
+<a class="sc" href="misa-img/p15-2.webp" target="_blank"><img src="misa-img/p15-2.webp" width="722" height="248" alt="Partitura" loading="lazy"></a>
+<p class="tr">Este es el misterio de la Fe. Anunciamos tu muerte <span class="rb">℣.</span> <span class="rb">℟.</span> Señor, y proclamamos tu resurrección, hasta que vuelvas.</p>
+</section>
+<section class="sec" id="s13"><h2>Pater noster</h2>
+<h3>Canto gregoriano</h3><audio controls preload="none" src="audio/pater-noster.mp3"></audio>
+<h3>Padre nuestro (en castellano)</h3><audio controls preload="none" src="audio/padre-nuestro.mp3"></audio>
+<a class="sc" href="misa-img/p16-1.webp" target="_blank"><img src="misa-img/p16-1.webp" width="721" height="1184" alt="Partitura" loading="lazy"></a>
+<a class="sc" href="misa-img/p17-1.webp" target="_blank"><img src="misa-img/p17-1.webp" width="674" height="820" alt="Partitura" loading="lazy"></a>
+</section>
+<section class="sec" id="s14"><h2>Quia tuum</h2>
+<h3>Canto gregoriano</h3><audio controls preload="none" src="audio/quia-tuum.mp3"></audio>
+<h3>Tuyo es el reino</h3><audio controls preload="none" src="audio/tuyo-es-el-reino.mp3"></audio>
+<a class="sc" href="misa-img/p17-2.webp" target="_blank"><img src="misa-img/p17-2.webp" width="963" height="173" alt="Partitura" loading="lazy"></a>
+<p class="tr">Tuyo es el reino, tuyo el poder y la gloria por siempre Señor. <span class="rb">℟.</span></p>
+</section>
+<section class="sec" id="s15"><h2>Agnus Dei XVI</h2>
+<audio controls preload="none" src="audio/agnus-dei-xvi.mp3"></audio>
+<a class="sc" href="misa-img/p18-1.webp" target="_blank"><img src="misa-img/p18-1.webp" width="538" height="492" alt="Partitura" loading="lazy"></a>
+<p class="tr"><span class="rb">C</span>ordero de Dios, que quitas el pecado del mundo, ten piedad de nosotros.</p>
+<p class="tr">Cordero de Dios, que quitas el pecado del mundo, ten piedad de nosotros.</p>
+<p class="tr">Cordero de Dios, que quitas el pecado del mundo, danos la paz.</p>
+</section>
+<section class="sec" id="s16"><h2>Comunión</h2>
+
+<h3 id="h20">Como el Ciervo</h3>
+<audio controls preload="none" src="audio/como-el-ciervo.mp3"></audio>
+<p class="">Como el ciervo anhela el agua viva, te busco Dios, ¡oh limpio manantial!, lejos de Ti, Señor mi sed se aviva de ver por fin tu gloria y tu esplendor.</p>
+<p class="">Gozo los bienes que tu amor nos brinda, mas sólo a Ti, te quiero de verdad. Tú, sólo Tú, ¡inmensa recompensa!, despiertas más mi sed que cualquier bien.</p>
+<p class="">Nos das, Señor, tu gracia en esta vida, al viador lo quieres refrescar, pero la sed de contemplar tu rostro, aumenta más, cuanto más cerca estás.</p>
+<p class="">Cuando el dolor quebranta mi energía, tu Nombre es luz, apoyo y dirección. Huye el temor y surge la esperanza, yendo a tu luz la noche dejo atrás.</p>
+<details class="part"><summary>Ver partitura</summary><img src="part/como-el-ciervo-1.webp" alt="Partitura" loading="lazy"></details>
+<h3 id="h21">Cuerpo y Sangre de Jesus</h3>
+<audio controls preload="none" src="audio/cuerpo-y-sangre.mp3"></audio>
+<p class="it">Cuerpo y sangre de Jesús, Pan de Vida, cáliz del Señor en la Eucaristía.</p>
+<p class="">Redimidos por Su amor, bautizados en Su muerte, renovemos las promesas antes de comer, Su Cuerpo y Su Sangre.</p>
+<p class="">El Espíritu de Dios confirmó nuestro Bautismo, y hoy imprime en nuestras almas, el sello de unión de la Eucaristía.</p>
+<p class="">Como granos de la vid, como granos de la espiga, un cuerpo todos formamos, en la gran unión del amor cristiano.</p>
+<p class="">Por la carne de Jesús Dios nos hace de su raza, y en el pueblo de elegidos, somos parte fiel de su sacerdocio.</p>
+<p class="">Esta mesa fraternal que nos nutre en el destierro, es figura del banquete, que nos reunirá con Cristo en el Cielo.</p>
+<details class="part"><summary>Ver partitura</summary><img src="part/cuerpo-y-sangre-de-jesus-1.webp" alt="Partitura" loading="lazy"></details>
+<h3 id="h22">En la Postrera Cena</h3>
+<audio controls preload="none" src="audio/en-la-postrera-cena.mp3"></audio>
+<p class="">En la postrera Cena, antes de su Pasión, dijo el Señor las frases de la Consagración</p>
+<p class="">Tomad, este es Mi Cuerpo, esta Mi Sangre es, que por el mundo entrego, Misterio de la Fe.</p>
+<p class="">Después hacia el Calvario, para morir marchó, y en una Cruz clavado, su Sangre derramó.</p>
+<p class="">Católicos hermanos, sedientos de Su amor, en Su memoria hagamos, lo que El nos ordenó.</p>
+<p class="">Comamos de Su Carne, que es Pan de Eternidad, bebamos de Su Sangre, la Vida Celestial.</p>
+<details class="part"><summary>Ver partitura</summary><img src="part/en-la-postrera-cena-1.webp" alt="Partitura" loading="lazy"></details>
+<h3 id="h23">Es mi Padre</h3>
+<audio controls preload="none" src="audio/es-mi-padre.mp3"></audio>
+<p class="">Es mi Padre quien os da verdadero Pan del cielo, el que coma de este Pan, vivirá eternamente. Yo soy ese Pan de Vida que ha bajado desde el cielo.</p>
+<p class="it">Creemos Señor en tu palabra, Tú eres el Pan que da la vida.</p>
+<p class="">Todo aquél que venga a Mí, no padecerá más hambre, todo aquél que crea en Mí, no padecerá más sed: es mi Carne la comida, y es Mi Sangre la bebida.</p>
+<p class="">El que come de este Pan, mora en Mí y yo en él, el que bebe de esta copa tiene ya la Vida Eterna, yo lo resucitaré en el día del Señor.</p>
+<details class="part"><summary>Ver partitura</summary><img src="part/es-mi-padre-1.webp" alt="Partitura" loading="lazy"></details>
+<h3 id="h24">Oh Buen Jesús</h3>
+<audio controls preload="none" src="audio/oh-buen-jesus.mp3"></audio>
+<p class="">Oh, buen Jesús yo creo firmemente, que por mi bien estás en el Altar, que das Tu Cuerpo y Sangre juntamente, al alma fiel en celestial manjar.</p>
+<p class="">Indigno soy, confieso avergonzado, de recibir la Santa Comunión, Jesús que ves mi nada y mi pecado, repara Tú mi pobre corazón.</p>
+<p class="">Dulce maná y celestial comida, gozo y salud de quien te come bien, ven sin tardar, mi Dios, mi Luz, mi Vida, desciende a mí, hasta mi pecho ven.</p>
+<details class="part"><summary>Ver partitura</summary><img src="part/oh-buen-jesus-1.webp" alt="Partitura" loading="lazy"></details>
+<h3 id="h25">Señor mi Pastor</h3>
+<audio controls preload="none" src="audio/senor-mi-pastor.mp3"></audio>
+<p class="it">Señor mi pastor, eres Tú, nada podrá faltar, donde me guiaras.</p>
+<p class="">Al fresco de tus pastos, me has hecho descansar, allí en tus limpias aguas, mi sed has de calmar.</p>
+<p class="">En este valle oscuro, no temo ya el dolor, pues cerca de tu casa, refuerzo mi vigor.</p>
+<p class="">La mesa me preparas, y el vino del festín, mi copa desbordante, embriágame sin fin.</p>
+<p class="">Tu aceite vivifica, mi frente con su unción, encuentro la abundancia, viviendo en tu mansión.</p>
+<p class="">Tú trazas mi sendero, que va hacia tu heredad, así mejor conozco, tu gloria y tu bondad.</p>
+<p class="">Tu luz, tu paz, tu gracia, doquier me seguirán, un día a tu morada, feliz me llevarán.</p>
+<details class="part"><summary>Ver partitura</summary><img src="part/senor-mi-pastor-1.webp" alt="Partitura" loading="lazy"></details>
+<h3 id="h26">Vayamos a la Mesa</h3>
+<audio controls preload="none" src="audio/vayamos-a-la-mesa.mp3"></audio>
+<p class="it">Vayamos a la Mesa del Padre celestial, que allí Jesús ofrece, el Pan de Eternidad.</p>
+<p class="">Señor, hoy tu visita, queremos recibir, y renovar las vidas, uniéndonos a Ti.</p>
+<p class="">Tú vienes a nosotros, amigo de verdad, que nada nos separe, Señor de tu amistad.</p>
+<p class="">Tú sólo eres camino que nos conduce a Dios, revélanos al Padre y muéstranos su amor.</p>
+<p class="">La Santa Eucaristía renueva tu Pasión, por ella nuestra vida se asocie a tu dolor.</p>
+<p class="">Señor, hoy nos congrega la mesa de tu Altar, nos una para siempre la gloria celestial.</p>
+<details class="part"><summary>Ver partitura</summary><img src="part/vayamos-a-la-mesa-1.webp" alt="Partitura" loading="lazy"></details>
+<h3 id="h27">Yo Soy de Dios</h3>
+<audio controls preload="none" src="audio/yo-soy-de-dios.mp3"></audio>
+<p class="">¡Yo soy de Dios! oh noble pensamiento, que anega el alma en celestial amor, un Dios potente hasta albergarse llega, en mi pobre y estrecho corazón.</p>
+<p class="it">Yo nada anhelo, yo soy feliz, que el Rey del cielo, ya mora en mí.</p>
+<p class="">¡Yo soy de Dios! El cielo me contempla, y el ángel que se acerca a mí veloz, halla mi pecho en templo convertido, donde el Eterno fija su mansión.</p>
+<p class="">¡Yo soy de Dios! La Sangre Inmaculada, que de una Virgen cándida tomó, ¡oh gran prodigio! con mi sangre llega, hasta mezclarse en íntima unión.</p>
+<details class="part"><summary>Ver partitura</summary><img src="part/yo-soy-de-dios-1.webp" alt="Partitura" loading="lazy"></details>
+<h3 id="h28">Yo Soy el Pan de Vida</h3>
+<audio controls preload="none" src="audio/yo-soy-el-pan-de-vida.mp3"></audio>
+<p class="">Yo soy el Pan de Vida, el que venga a Mí no tendrá hambre, el que crea en Mí no tendrá sed, nadie viene a Mí si mi Padre no le atrae.</p>
+<p class="it">Yo lo resucitaré, yo lo resucitaré, yo lo resucitaré en el día final.</p>
+<p class="">El Pan que Yo daré es mi cuerpo, Vida para el mundo, el que siempre coma de mi carne vivirá en Mí como Yo vivo en mi Padre.</p>
+<p class="">Yo soy esa bebida que se prueba y no se siente sed, el que siempre beba de mi sangre vivirá en Mí y tendrá la Vida eterna.</p>
+<p class="">Sí, mi Señor, yo creo que has venido al mundo a redimirnos, que Tú eres el Hijo de Dios y que estás aquí, alentando nuestras almas.</p>
+<details class="part"><summary>Ver partitura</summary><img src="part/yo-soy-el-pan-de-vida-1.webp" alt="Partitura" loading="lazy"></details>
+<h3 id="h29">Yo Soy el Pan Vivo</h3>
+<audio controls preload="none" src="audio/yo-soy-el-pan-vivo.mp3"></audio>
+<p class="it">En verdad os digo, Yo soy el Pan Vivo, del cielo bajé.</p>
+<p class="">Conocimos tu rostro divino, al fin del camino allá en Emaús. Descubrimos en Ti al Mesías cuando Tú partías el Pan del amor.</p>
+<p class="">Tú estás a la puerta y llamas, yo sé que me amas y quieres entrar, ya está pronta la cena en la mesa, según tu promesa podemos cenar.</p>
+<p class="">El que come mi Carne divina, tendrá eterna vida, en Mí mora y Yo en él, y mi Carne en verdad es comida, mi Sangre bebida, nos dice el Señor.</p>
+<p class="">Vuestros padres allá en el desierto, comieron y han muerto, comieron maná, Y el Pan del Señor verdadero, desciende del cielo y la vida nos da.</p>
+<p class="">Y los hombres aquellos dijeron: “Señor, danos siempre a comer de ese Pan”. Y al mundo mostrad que he venido, viviendo unidos en gracia y en paz.</p>
+<p class="">No te vayas Jesús que anochece, y el peligro crece, si te vas, Señor. Es mi Padre que os da el verdadero, en verdad, Pan del cielo y la resurrección.</p>
+<p class="">Junto a Ti soy feliz, nada anhelo, mi pecho es un cielo, aquí mora Dios. Qué dulzura, Jesús, si un abrazo, como dulce lazo, nos une a los dos.</p>
+<details class="part"><summary>Ver partitura</summary><img src="part/yo-soy-el-pan-vivo-1.webp" alt="Partitura" loading="lazy"></details>
+</section>
+<section class="sec" id="s17"><h2>Post comunión</h2>
+
+<h3 id="h30">Anima Christi</h3>
+<audio controls preload="none" src="audio/anima-christi.mp3"></audio>
+<p class="it">Anima Christi, sanctifica me, corpus Christi, salva me, sanguis Christi, inebria me, aqua lateris Christi, lava me</p>
+<p class="">Passio Christi, conforta me, o bone Iesu, exaudi me, intra vulnera tua, absconde, absconde me</p>
+<p class="">Ne permittas a te me separari, ab hoste maligno defende me, in hora mortis meae, voca me, voca me</p>
+<p class="">Et iube me venire ad te, ut cum Sanctis tuis laudem te, per infinita saecula, saeculorum, amen</p>
+<p class="tr"><span class="rb">A</span>lma de Cristo, santifícame, Cuerpo de Cristo, sálvame, Sangre de Cristo, embriágame, agua del costado de Cristo, lávame. <span class="rb">2.</span> Pasión de Cristo, confórtame. ¡Oh, buen Jesús, óyeme! Dentro de tus llagas, escóndeme. <span class="rb">3.</span> No permitas que me aparte de ti. Del enemigo, defiéndeme. En mi muerte, llámame. <span class="rb">4.</span> Y mándame ir a ti, para que con tus santos te alabe, por los siglos de los siglos. Amén.</p>
+<details class="part"><summary>Ver partitura</summary><img src="part/anima-christi-1.webp" alt="Partitura" loading="lazy"><img src="part/anima-christi-2.webp" alt="Partitura" loading="lazy"><img src="part/anima-christi-3.webp" alt="Partitura" loading="lazy"><img src="part/anima-christi-4.webp" alt="Partitura" loading="lazy"><img src="part/anima-christi-5.webp" alt="Partitura" loading="lazy"><img src="part/anima-christi-6.webp" alt="Partitura" loading="lazy"><img src="part/anima-christi-7.webp" alt="Partitura" loading="lazy"></details>
+<h3 id="h31">Adoro te devote</h3>
+<audio controls preload="none" src="audio/adoro-te-devote.mp3"></audio>
+<a class="sc" href="misa-img/p24-1.webp" target="_blank"><img src="misa-img/p24-1.webp" width="961" height="595" alt="Partitura" loading="lazy"></a>
+<p class="">Visus, tactus, gustus in te fállitur, sed audítu solo tuto créditur: Credo quidquid dixit Dei Filius: nil hoc verbo veritátis vérius.</p>
+<p class="">In Cruce latébat sola Déitas, at hic latet simul et humánitas: ambo tamen credens atque cónfitens, peto quod petívit latro paénitens.</p>
+<p class="">Plagas, sicut thomas, non intúeor: Deum tamen meum te confíteor: fac me tibi semper magis crédere, in te spem habére, te dilígere.</p>
+<p class="">O memoriále mortis Dómini, panis vivus vitam præstans hómini: præsta meæ menti de te vívere, et te illi semper dulce sápere.</p>
+<p class="">Pie pellicáne, Jesu Dómine, me immúndum munda tuo Sánguine: cujus una stilla salvum fácere, totum mundum quit ab omni scélere.</p>
+<p class="">Jesu, quem velátum nunc aspício, oro fiat illud quod tam sítio: ut te reveláta cernens fácie, visu sim beátus tuæ glóriæ. Amen.</p>
+<p class="tr"><span class="rb">T</span>e adoro con devoción, Dios escondido, oculto verdaderamente bajo estas apariencias. A Ti se somete mi corazón por completo, y se rinde totalmente al contemplarte. <span class="rb">2.</span> Al juzgar de Ti, se equivocan la vista, el tacto, el gusto; pero basta el oído para creer con firmeza; creo todo lo que ha dicho el Hijo de Dios: nada es más verdadero que esta Palabra de verdad. <span class="rb">3.</span> En la Cruz se escondía sólo la Divinidad, pero aquí se esconde también la Humanidad; sin embargo, creo y confieso ambas cosas, y pido lo que pidió aquel ladrón arrepentido. <span class="rb">4.</span> No veo las llagas como las vio Tomás pero confieso que eres mi Dios: haz que yo crea más y más en Ti, que en Ti espere y que te ame. <span class="rb">5.</span> ¡Memorial de la muerte del Señor! Pan vivo que das vida al hombre: concede a mi alma que de Ti viva y que siempre saboree tu dulzura. <span class="rb">6.</span> Señor Jesús, Pelícano bueno, límpiame a mí, inmundo, con tu Sangre, de la que una sola gota puede liberar de todos los crímenes al mundo entero.</p>
+<p class="tr"><span class="rb">7.</span> Jesús, a quien ahora veo oculto, te ruego, que se cumpla lo que tanto ansío: que al mirar tu rostro cara a cara, sea yo feliz viendo tu gloria. Amén.</p>
+</section>
+<section class="sec" id="s18"><h2>Adoremus in aeternum</h2>
+<audio controls preload="none" src="audio/adoremus-in-aeternum.mp3"></audio>
+<details class="part"><summary>Ver partitura</summary><img src="part/adoremus-in-aeternum-1.webp" alt="Partitura" loading="lazy"><img src="part/adoremus-in-aeternum-2.webp" alt="Partitura" loading="lazy"></details>
+<p class="tr">Adoremus in aeternum Sanctissimum Sacramentum.</p>
+<p class="">Lauda te Dominum, omnes gentes, laudate Eum, omnes populi.</p>
+<p class="">Quoniam confirmata est super nos misericordia ejus, et veritas Domini manet in aeternum.</p>
+<p class="">Gloria Patri, et Filio, et Spiritui Sancto. Sicut erat in principio, et nunc, et semper, et in saecula saeculorum. Amen.</p>
+<p class="tr">Adoremos eternamente al Santísimo Sacramento.</p>
+<p class="tr"><span class="rb">Sal.</span> Alabad al Señor, todas las naciones; alabadle, todos los pueblos. Porque su misericordia nos es firme, y la verdad del Señor permanece para siempre.</p>
+<p class="tr">Gloria al Padre, al Hijo y al Espíritu Santo: como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.</p>
+</section>
+<section class="sec" id="s19"><h2>Ite, missa est</h2>
+
+<a class="sc" href="misa-img/p26-1.webp" target="_blank"><img src="misa-img/p26-1.webp" width="733" height="179" alt="Partitura" loading="lazy"></a>
+<a class="sc" href="misa-img/p26-2.webp" target="_blank"><img src="misa-img/p26-2.webp" width="717" height="176" alt="Partitura" loading="lazy"></a>
+</section>
+<section class="sec" id="s20"><h2>A la Santísima Virgen</h2>
+
+<h3 id="h32">Alma Redemptoris Mater</h3>
+<audio controls preload="none" src="audio/alma-redemptoris-mater.mp3"></audio>
+<a class="sc" href="misa-img/p27-1.webp" target="_blank"><img src="misa-img/p27-1.webp" width="673" height="698" alt="Partitura" loading="lazy"></a>
+<p class="tr"><span class="rb">S</span>anta Madre del Redentor, que sigues siendo puerta abierta del cielo y estrella del mar, socorre al pueblo que cae, pero que procura levantarse. Tú, que engendraste con pasmo de la naturaleza a tu santo Creador. Virgen antes y después de haber recibido de boca de Gabriel aquel Ave, ten piedad de los pecadores.</p>
+<h3 id="h33">Ave Regina caelorum</h3>
+<audio controls preload="none" src="audio/ave-regina-caelorum.mp3"></audio>
+<a class="sc" href="misa-img/p28-1.webp" target="_blank"><img src="misa-img/p28-1.webp" width="674" height="547" alt="Partitura" loading="lazy"></a>
+<p class="tr"><span class="rb">S</span>alve, Reina de los cielos, Salve, Señora de los Ángeles; Salve, raíz, salve, puerta de la cual al mundo nació la Luz. Gózate, Virgen gloriosa, más que todas hermosa. Salve, ¡oh, Virgen agraciadísima! y por nosotros ruega a Cristo.</p>
+<h3 id="h34">Regina caeli</h3>
+<audio controls preload="none" src="audio/regina-caeli.mp3"></audio>
+<a class="sc" href="misa-img/p28-2.webp" target="_blank"><img src="misa-img/p28-2.webp" width="474" height="196" alt="Partitura" loading="lazy"></a>
+<a class="sc" href="misa-img/p29-1.webp" target="_blank"><img src="misa-img/p29-1.webp" width="474" height="96" alt="Partitura" loading="lazy"></a>
+<p class="tr"><span class="rb">R</span>eina del cielo, alégrate, aleluya; pues quien mereciste engendrar, aleluya; resucitó, como lo había dicho, aleluya: Ruega por nosotros a Dios, aleluya.</p>
+<h3 id="h35">Salve Regina</h3>
+<audio controls preload="none" src="audio/salve-regina.mp3"></audio>
+<a class="sc" href="misa-img/p29-2.webp" target="_blank"><img src="misa-img/p29-2.webp" width="640" height="665" alt="Partitura" loading="lazy"></a>
+<p class="tr"><span class="rb">D</span>ios te salve, Reina y Madre de Misericordia, vida, dulzura y esperanza nuestra, Dios te salve. A ti clamamos los desterrados hijos de Eva. A ti suspiramos gimiendo y llorando en este valle de lágrimas. Ea pues, Señora abogada nuestra, vuelve a nosotros esos tus ojos misericordiosos; y después de este destierro muéstranos a Jesús, fruto bendito de tu vientre. Oh, clementísima. Oh, piadosa. Oh, dulce Virgen María.</p>
+</section>
+<section class="sec" id="s21"><h2>Cristo Jesús</h2>
+<audio controls preload="none" src="audio/cristo-jesus.mp3"></audio>
+<details class="part"><summary>Ver partitura</summary><img src="part/cristo-jesus-1.webp" alt="Partitura" loading="lazy"></details>
+<p class="tr"><span class="rb">1.</span> Cristo Jesús, en Ti la Patria espera, gloria buscando con intenso ardor, guíala Tú, bendice su bandera dando a su faz, magnífico esplendor.</p>
+<p class="tr">Salve divino, foco de Amor, salva al pueblo argentino, escucha su clamor, salva al pueblo argentino, Sagrado Corazón!</p>
+<p class="tr"><span class="rb">2.</span> Oh Corazón!, de caridad venero, lejos de Ti no espera salvación; salva su honor, arroja a su sendero luz inmortal, destello de tu Amor.</p>
+<p class="tr"><span class="rb">3.</span> Siempre jamás, nuestra Nación creyente, jura ante Dios, su pabellón seguir; sólo ante Ti la pudorosa frente inclinará sus votos al cumplir.</p>
+<p class="tr"><span class="rb">4.</span> Brille la paz en su bendito suelo, brille tu Amor, en su virgínea faz. Marche, a tu Luz, a conquistar el Cielo, Patria feliz, que jura a Dios amar!</p>
+<p class="tr"><span class="rb">5.</span> Dicha y honor disfruten los hogares donde la imagen de tu pecho esté: digna piedad circunde los altares, flor celestial de la cristiana Fe.</p>
+<p class="tr"><span class="rb">6.</span> Dulce Jesús, poblados y desiertos, piden, al par, tu santa bendición: duerman en paz nuestros queridos muertos, salva el hogar, la Patria y religión.</p>
+</section>
+<section class="sec" id="s22"><h2>Himno a San Benito</h2>
+<audio controls preload="none" src="audio/himno-san-benito.mp3"></audio>
+<a class="sc" href="misa-img/p31-1.webp" target="_blank"><img src="misa-img/p31-1.webp" width="1080" height="1504" alt="Partitura" loading="lazy"></a>
+</section>
+<section class="sec" id="s23"><h2>Grabaciones</h2><p>Todas las grabaciones, ordenadas como en la carpeta. Tocá un título para ir al canto y escucharlo.</p><h3 id="g1">Aclamaciones (6)</h3><div class="gl"><p><a href="#s6">Aleluya 1</a></p><p><a href="#s6">Aleluya 2</a></p><p><a href="#s6">Aleluya 3</a></p><p><a href="#s8">Señor, escucha y ten piedad</a></p><p><a href="#s12">Anunciamos tu muerte, Señor</a></p><p><a href="#s14">Tuyo es el reino</a></p></div><h3 id="g2">Gregoriano (15)</h3><div class="gl"><p><a href="#s2">Kyrie XVI</a></p><p><a href="#s3">Asperges me ad libitum I</a></p><p><a href="#s4">Vidi aquam</a></p><p><a href="#s5">Gloria Ambrosiano</a></p><p><a href="#s7">Credo III</a></p><p><a href="#s11">Sanctus XVI</a></p><p><a href="#s12">Mysterium fidei</a></p><p><a href="#s13">Pater noster</a></p><p><a href="#s14">Quia tuum</a></p><p><a href="#s15">Agnus Dei XVI</a></p><p><a href="#h31">Adoro te devote</a></p><p><a href="#h32">Alma Redemptoris Mater</a></p><p><a href="#h33">Ave Regina caelorum</a></p><p><a href="#h34">Regina caeli</a></p><p><a href="#h35">Salve Regina</a></p></div><h3 id="g3">Polifonía (2)</h3><div class="gl"><p><a href="#s18">Adoremus in aeternum</a></p><p><a href="#h30">Anima Christi</a></p></div><h3 id="g4">Cantos varios en castellano (32)</h3><div class="gl"><p><a href="#h1">Alma Bendice al Señor</a></p><p><a href="#h2">Christus Vincit</a></p><p><a href="#h3">Comienza el Sacrificio</a></p><p><a href="#h4">El Señor es mi Fortaleza</a></p><p><a href="#h5">En Medio de los Pueblos</a></p><p><a href="#h6">Gloria y Honor a ti Señor</a></p><p><a href="#h7">Lleguemos hasta el Señor</a></p><p><a href="#h8">Me Adelantaré</a></p><p><a href="#h9">Pueblo de Reyes</a></p><p><a href="#h10">Rey de los Reyes</a></p><p><a href="#h11">Señor Ante Tus Plantas</a></p><p><a href="#h12">Un Solo Señor</a></p><p><a href="#h13">Vayamos Jubilosos</a></p><p><a href="#h14">Venimos con Alegría</a></p><p><a href="#h15">Nuestra Oración</a></p><p><a href="#h16">Padre Nuestro Recibid</a></p><p><a href="#h17">Recibe Oh Dios el Pan</a></p><p><a href="#h18">Recibe Oh Padre Santo</a></p><p><a href="#h19">Señor Bendito Seas</a></p><p><a href="#h20">Como el Ciervo</a></p><p><a href="#h21">Cuerpo y Sangre de Jesus</a></p><p><a href="#h22">En la Postrera Cena</a></p><p><a href="#h23">Es mi Padre</a></p><p><a href="#h24">Oh Buen Jesús</a></p><p><a href="#h25">Señor mi Pastor</a></p><p><a href="#h26">Vayamos a la Mesa</a></p><p><a href="#h27">Yo Soy de Dios</a></p><p><a href="#h28">Yo Soy el Pan de Vida</a></p><p><a href="#h29">Yo Soy el Pan Vivo</a></p><p><a href="#s21">Cristo Jesús</a></p><p><a href="#s22">Himno a San Benito</a></p><p><a href="#s13">Padre nuestro</a></p></div></section>
+<section class="sec" id="s24"><h2>Para ensayar</h2><p>Para practicar los cantos en casa.</p><h3>Cantos gregorianos cantados</h3><p>Lista de YouTube con todos los cantos gregorianos del cancionero, en orden, cantados y con su partitura.</p><a class="btn" href="https://youtube.com/playlist?list=PL8F9IyTZor3q35MeiCHBoVz2F3NDTd5Bu" target="_blank" rel="noopener">Abrir la lista en YouTube</a><h3>Partituras gregorianas del día</h3><p>Página con partituras de canto gregoriano organizadas para la liturgia.</p><a class="btn" href="https://bbloomf.github.io/jgabc/propers.html" target="_blank" rel="noopener">Abrir la página de partituras</a><p class="it">Hay una aplicación para Android. En iPhone no funciona bien.</p></section>
+</main>
+<footer>Capilla Santo Cristo · Villanueva 929 · Palermo</footer>
+<script>
+(function(){var R=document.documentElement,fs=1,th="dark";
+try{fs=parseFloat(localStorage.getItem("mfs"))||1;th=localStorage.getItem("mth")||"dark"}catch(e){}
+function ap(){R.style.setProperty("--fs",fs);R.setAttribute("data-theme",th)}ap();
+document.addEventListener("click",function(e){var a=e.target.getAttribute&&e.target.getAttribute("data-a");if(!a)return;
+ if(a=="+")fs=Math.min(1.5,fs+.1);if(a=="-")fs=Math.max(.9,fs-.1);if(a=="t")th=th=="dark"?"light":"dark";ap();
+ try{localStorage.setItem("mfs",fs);localStorage.setItem("mth",th)}catch(x){}})})();
+</script><script>
+document.documentElement.classList.add("js");
+document.addEventListener("play",function(e){var a=document.getElementsByTagName("audio");for(var i=0;i<a.length;i++)if(a[i]!==e.target)a[i].pause()},true);
+(function(){
+var secs=[].slice.call(document.querySelectorAll(".sec")),home=document.getElementById("home"),dr=document.getElementById("drawer"),sh=document.getElementById("shade");
+function close(){dr.classList.remove("on");sh.classList.remove("on")}
+document.getElementById("mb").onclick=function(){dr.classList.add("on");sh.classList.add("on")};
+sh.onclick=close;dr.addEventListener("click",function(e){if(e.target.tagName=="A")close()});
+secs.forEach(function(s,i){var p=secs[i-1],n=secs[i+1],d=document.createElement("div");d.className="pn";
+ d.innerHTML=(p?'<a href="#'+p.id+'">← '+p.querySelector("h2").textContent+'</a>':'<a href="#home">← Índice</a>')+(n?'<a href="#'+n.id+'">'+n.querySelector("h2").textContent+' →</a>':'<a href="#home">Índice</a>');s.appendChild(d)});
+function show(){var id=decodeURIComponent(location.hash.slice(1))||"home",el=document.getElementById(id),sec=el&&(el.closest?el.closest(".sec"):null);
+ secs.forEach(function(s){s.classList.remove("on")});home.classList.remove("on");
+ if(id=="home"||!el){home.classList.add("on");window.scrollTo(0,0);return}
+ if(sec){sec.classList.add("on");if(el==sec)window.scrollTo(0,0);else el.scrollIntoView()}}
+addEventListener("hashchange",show);show();
+})();
+</script></body></html>
